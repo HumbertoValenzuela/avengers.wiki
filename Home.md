@@ -4,4 +4,5 @@
 
 ### Instalación
 
-Instalación[Instalación](Instalacion)
+
+[Instalación](https://github.com/HumbertoValenzuela/avengers/wiki/Instalaci%C3%B3n)
